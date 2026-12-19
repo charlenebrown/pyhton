@@ -1,4 +1,5 @@
-# Write function here
+def calculate_pay(hours_worked, pay_per_hour):
+    return hours_worked * pay_per_hour
 
 # Worked 40 hours at $20 an hour
 print(calculate_pay(40,20))
@@ -6,3 +7,5 @@ print(calculate_pay(40,20))
 print(calculate_pay(50,20))
 # Worked 40 hours at $12 an hour
 print(calculate_pay(40,12))
+# Worked 20 hours at $35 an hour
+print(calculate_pay(20,35))
