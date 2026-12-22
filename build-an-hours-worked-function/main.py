@@ -14,3 +14,12 @@ print(calculate_pay(50,20))
 print(calculate_pay(40,12))
 # Worked 20 hours at $35 an hour
 print(calculate_pay(20,35))
+
+def calculate_monthly_pay(wk_1_hours, pay_per_hour):
+    week1_pay = calculate_pay(wk_1_hours, pay_per_hour)
+    week2_pay = calculate_pay(wk_1_hours, pay_per_hour)
+    week3_pay = calculate_pay(wk_1_hours, pay_per_hour)
+    week4_pay = calculate_pay(wk_1_hours, pay_per_hour)
+    return week1_pay + week2_pay + week3_pay+ week4_pay
+    
+    print(Calculate_monthly_pay(40,50,35,40,50))
