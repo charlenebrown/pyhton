@@ -8,7 +8,7 @@ turtle.pencolor("teal")
 turtle.forward(100)
 turtle.right(60)
 
-turtle.pencolor("yellow")
+turtle.pencolor("dark-yellow")
 turtle.forward(100)
 turtle.right(60)
 
