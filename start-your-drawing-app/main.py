@@ -4,7 +4,7 @@ turtle.pencolor("green")
 turtle.forward(100)
 turtle.right(60)
 
-turtle.pencolor("blue")
+turtle.pencolor("teal")
 turtle.forward(100)
 turtle.right(60)
 
